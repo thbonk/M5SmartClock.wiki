@@ -1,4 +1,2 @@
-# Welcome to the M5SmartClock wiki!
-
-## Contents
+# Contents
 * [User Stories](UserStories)
