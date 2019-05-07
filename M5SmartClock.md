@@ -1,2 +1,2 @@
-# Contents
+## Contents
 * [User Stories](UserStories)
