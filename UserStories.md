@@ -1,0 +1,2 @@
+## As a User I want to connect to my home Wifi, such that online resources can be accessed.
+## As a User I want to retrieve the current time from a NTP server, such that I don't need to set the current time and date manually.
